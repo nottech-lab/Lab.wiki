@@ -1,1 +1,1 @@
-Welcome to the Lab wiki!
+This document has been prepared to serve as a self-guide to allow new applicants to understand the purpose of the program and to help them participate in the application process as expected. It is a must that all new applicants follow these instructions as they will determine whether you will be selected or not. In this document, we have shared some key aspects of our operations and most importantly we also talk about the things you must do to get set and take part in the application process.
